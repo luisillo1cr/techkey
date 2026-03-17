@@ -5,9 +5,14 @@ import tailwindcss from '@tailwindcss/vite'
 /**
  * Configuración principal de Vite.
  *
- * Se mantiene una configuración simple y estable para
- * despliegue en GitHub Pages.
+ * Notas:
+ * - base debe coincidir con el nombre del repositorio
+ *   porque GitHub Pages publica el sitio bajo:
+ *   /techkey/
+ * - HashRouter resuelve rutas internas
+ * - base resuelve rutas de assets del build
  */
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: '/techkey/',
 })
